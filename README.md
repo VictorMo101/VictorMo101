@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Victor Mortensen
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=06C6FF&width=600&lines=Currently+studying+Web+Development;Educated+in+Multimedia+Design;Always+learning+something+new)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=0583AB&width=600&lines=Currently+studying+Web+Development;Educated+in+Multimedia+Design;Always+learning+something+new)](https://git.io/typing-svg)
 
 ## 🛠️ Tech & Tools
 
